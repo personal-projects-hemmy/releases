@@ -1,15 +1,15 @@
-version: 1.1.2
-versionCode: 13
+version: 1.1.3
+versionCode: 14
 files:
-  - url: tantana-1.1.2.apk
-    sha512: c4F5P9wSlZsJglS//3g/9WlkR1VNc4bSED+W9VTyGqZgK5HD98BCmWbNp4a8/PBjdmpkSAhLu+AN2NbaaSgTnQ==
-    size: 44772740
-path: https://github.com/personal-projects-hemmy/releases/releases/download/tantana-v1.1.2/tantana-1.1.2.apk
-url: https://github.com/personal-projects-hemmy/releases/releases/download/tantana-v1.1.2/tantana-1.1.2.apk
-sha512: c4F5P9wSlZsJglS//3g/9WlkR1VNc4bSED+W9VTyGqZgK5HD98BCmWbNp4a8/PBjdmpkSAhLu+AN2NbaaSgTnQ==
-sha256: f01a4160d1597745ff08b6eb8ce29aab206cfa942a955bfb733984debb414a70
-md5: 39480cf81f46fda65946363c6c105376
-size: 44772740
-releaseDate: '2026-11-26T08:23:59.000Z'
-notes: "Search and filter transactions; export transactions to CSV; home screen widget with weekly balance and an eye to hide amounts; updates now download in the background with a notification when ready."
-notesFr: "Recherche et filtres des transactions ; export CSV des transactions ; widget d'\u00e9cran d'accueil avec solde de la semaine et un \u0153il pour masquer les montants ; les mises \u00e0 jour se t\u00e9l\u00e9chargent en arri\u00e8re-plan avec une notification quand elles sont pr\u00eates."
+  - url: tantana-1.1.3.apk
+    sha512: 12p+1+daOzuRVfM0UiVI1kTgZfaoKx9FrcaqxLs53S6Ul3rVFZxW3a9XbycX9olTnAslzGvEse+PwoZtUfQapw==
+    size: 44916353
+path: https://github.com/personal-projects-hemmy/releases/releases/download/tantana-v1.1.3/tantana-1.1.3.apk
+url: https://github.com/personal-projects-hemmy/releases/releases/download/tantana-v1.1.3/tantana-1.1.3.apk
+sha512: 12p+1+daOzuRVfM0UiVI1kTgZfaoKx9FrcaqxLs53S6Ul3rVFZxW3a9XbycX9olTnAslzGvEse+PwoZtUfQapw==
+sha256: 2611d0a83fcef00072061995751d92bc83ebfdffab787d98f2e349bdd6c5153d
+md5: a0106bed63442060e2266aa35f4244cc
+size: 44916353
+releaseDate: '2026-12-02T15:37:26.000Z'
+notes: "Security menu with fingerprint, PIN or pattern; each account keeps its own data and sign-out wipes it; Edit profile with Sync now and a danger zone; bulk add and bulk delete; subcategories, suggestions and rich-text descriptions; a Moto tab; stop or delete recurring expenses; tap a calendar day to filter; tap a chart bar for category details; goal deposits count as expenses; two-second splash."
+notesFr: "Menu S\u00e9curit\u00e9 avec empreinte, code PIN ou sch\u00e9ma ; chaque compte a ses propres donn\u00e9es et la d\u00e9connexion les efface ; Modifier le profil avec Synchroniser et une zone sensible ; ajout et suppression en masse ; sous-cat\u00e9gories, suggestions et descriptions enrichies ; onglet Moto ; arr\u00eat ou suppression des d\u00e9penses r\u00e9currentes ; un jour du calendrier filtre les transactions ; un tap sur le graphique montre le d\u00e9tail de la cat\u00e9gorie ; les versements d\u2019objectifs sont des d\u00e9penses ; splash de deux secondes."
