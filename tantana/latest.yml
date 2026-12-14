@@ -1,15 +1,15 @@
-version: 1.1.4
-versionCode: 15
+version: 1.1.5
+versionCode: 16
 files:
-  - url: tantana-1.1.4.apk
-    sha512: hFNzbSvR2zTqvbOisEAYcwazJBSy5WKpa0ejqKpbU3pkSTqGV4nPhNy7QUXJy/4omgmZ/5QBstZ/L6H2VlKBxA==
-    size: 44928641
-path: https://github.com/personal-projects-hemmy/releases/releases/download/tantana-v1.1.4/tantana-1.1.4.apk
-url: https://github.com/personal-projects-hemmy/releases/releases/download/tantana-v1.1.4/tantana-1.1.4.apk
-sha512: hFNzbSvR2zTqvbOisEAYcwazJBSy5WKpa0ejqKpbU3pkSTqGV4nPhNy7QUXJy/4omgmZ/5QBstZ/L6H2VlKBxA==
-sha256: d5ed6856615ed5ed33e822ac18850e3199d54abd693bb57e22f28cb691b3b05f
-md5: ffcc0dfc239739ba1411184238ff3c37
-size: 44928641
-releaseDate: '2026-12-02T16:47:05.000Z'
-notes: "Confirmation dialogs now use Tantana's own styled modal. The update action is labelled \"Download the app\", and the install banner only appears while a download is in progress or when a newer version is ready to install."
-notesFr: "Les confirmations utilisent d\u00e9sormais la fen\u00eatre au style Tantana. L'action de mise \u00e0 jour s'appelle \u00ab T\u00e9l\u00e9charger l'application \u00bb, et la banni\u00e8re d'installation n'appara\u00eet que pendant un t\u00e9l\u00e9chargement ou lorsqu'une version plus r\u00e9cente est pr\u00eate \u00e0 installer."
+  - url: tantana-1.1.5.apk
+    sha512: 2FCWmQ/KDndfG71wHOBpxTo30yfjmn5BeTr+K9+PLBOSol75CT5h8bbXLHr1gW9tvHqssXOmbECpC27k4y07nQ==
+    size: 121651896
+path: https://github.com/personal-projects-hemmy/releases/releases/download/tantana-v1.1.5/tantana-1.1.5.apk
+url: https://github.com/personal-projects-hemmy/releases/releases/download/tantana-v1.1.5/tantana-1.1.5.apk
+sha512: 2FCWmQ/KDndfG71wHOBpxTo30yfjmn5BeTr+K9+PLBOSol75CT5h8bbXLHr1gW9tvHqssXOmbECpC27k4y07nQ==
+sha256: e068ec8245ad73378cea0f14958d6cff1a3aa441e37244d2cdfd26c727f348d5
+md5: 4a8e50bf498676cab77d2ce3098ba17c
+size: 121651896
+releaseDate: '2026-12-14T08:33:36.000Z'
+notes: "Tantana now runs on its own server, with two-step sign-in (2FA), moto service reminders and phone notifications. Existing users: tap \"Forgot password\" once to set a new password."
+notesFr: "Tantana fonctionne d\u00e9sormais sur son propre serveur, avec la connexion en deux \u00e9tapes (2FA), les rappels d'entretien moto et les notifications. Utilisateurs existants : appuyez une fois sur \u00ab Mot de passe oubli\u00e9 \u00bb pour choisir un nouveau mot de passe."
