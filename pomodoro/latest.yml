@@ -1,11 +1,11 @@
-version: 1.1.1
+version: 1.1.2
 files:
-  - url: https://github.com/personal-projects-hemmy/releases/releases/download/pomodoro-v1.1.1/pomodoro-1.1.1-setup.exe
-    sha512: j3WrC1Io4cVA9Cw7jxQk9WcHEBSaAIRWEpBcwni2zxLvitOuC4Je9Pjl1Go5PpdbFLYQCgXFSSdKjA7YGLu7Vw==
-    size: 117724452
-path: https://github.com/personal-projects-hemmy/releases/releases/download/pomodoro-v1.1.1/pomodoro-1.1.1-setup.exe
-sha512: j3WrC1Io4cVA9Cw7jxQk9WcHEBSaAIRWEpBcwni2zxLvitOuC4Je9Pjl1Go5PpdbFLYQCgXFSSdKjA7YGLu7Vw==
-releaseDate: '2026-11-25T14:37:19.480Z'
+  - url: https://github.com/personal-projects-hemmy/releases/releases/download/pomodoro-v1.1.2/pomodoro-1.1.2-setup.exe
+    sha512: de7FQPylOCcH0eGB9NZNunQr7hbSX7uW+C/I68uF0ENpdbehtGfkBDspxkmlqSZwS6uBokO3L8qxR4pp5zAkeg==
+    size: 122875561
+path: https://github.com/personal-projects-hemmy/releases/releases/download/pomodoro-v1.1.2/pomodoro-1.1.2-setup.exe
+sha512: de7FQPylOCcH0eGB9NZNunQr7hbSX7uW+C/I68uF0ENpdbehtGfkBDspxkmlqSZwS6uBokO3L8qxR4pp5zAkeg==
+releaseDate: '2026-12-28T12:33:10.779Z'
 releaseNotes: |
-  New: Settings with Display mode (Auto, Light or Dark).
-  Updates moved into Settings (gear icon in the sidebar).
+  New: pinned daily tasks, slash preset commands, and a project-level focus button.
+  Improvements: Today-first project header, previous-task suggestions, and Settings with display mode.
